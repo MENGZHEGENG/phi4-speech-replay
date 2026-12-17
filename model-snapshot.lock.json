@@ -1,0 +1,29 @@
+{
+  "model_repo": "microsoft/Phi-4-multimodal-instruct",
+  "model_revision": "93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+  "source_url": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct/tree/93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+  "files": {
+    "added_tokens.json": {"algorithm": "git_sha1", "digest": "af52cde61cc39aca58f7b7f04116b317116e75dd", "size_bytes": 249},
+    "config.json": {"algorithm": "git_sha1", "digest": "6f294fb015412e07443c36ecc01233c1211f8d0d", "size_bytes": 4631},
+    "configuration_phi4mm.py": {"algorithm": "git_sha1", "digest": "0abf4196bcf52128567ad4008062fcb2c0c45e33", "size_bytes": 11014},
+    "generation_config.json": {"algorithm": "git_sha1", "digest": "98769448b636893c5e5780bd4beb070e95a70b48", "size_bytes": 190},
+    "merges.txt": {"algorithm": "git_sha1", "digest": "dcecc4524288b351bbd0da8028e74e9b5bcdb9b5", "size_bytes": 2418348},
+    "model-00001-of-00003.safetensors": {"algorithm": "sha256", "digest": "c46bb03332d82f6a3eaf85bd20af388dd4d4d68b198c2203c965c7381a466094", "size_bytes": 4997504848},
+    "model-00002-of-00003.safetensors": {"algorithm": "sha256", "digest": "b3e812c0c8acef4e7f5e34d6c9f77a7640ee4a2b93ea351921365ac62f19918d", "size_bytes": 4952333128},
+    "model-00003-of-00003.safetensors": {"algorithm": "sha256", "digest": "7be96b7339303752634b202d3f377bcf312a03046586eca6cea23347ace1e65a", "size_bytes": 1199389232},
+    "model.safetensors.index.json": {"algorithm": "git_sha1", "digest": "dde52c7dc181beab5d91b97ba009ef4fc6626594", "size_bytes": 239890},
+    "modeling_phi4mm.py": {"algorithm": "git_sha1", "digest": "31fe013b98d269c5962e17968bc376992704036f", "size_bytes": 116057},
+    "preprocessor_config.json": {"algorithm": "git_sha1", "digest": "6dd46225a7f8996f811adb74f920995ef206260a", "size_bytes": 482},
+    "processing_phi4mm.py": {"algorithm": "git_sha1", "digest": "c4536317e3bef10a53438522682c7539663daad0", "size_bytes": 32775},
+    "processor_config.json": {"algorithm": "git_sha1", "digest": "e30d7f7420bde05b724784200abc9c4df4731edf", "size_bytes": 121},
+    "sample_finetune_speech.py": {"algorithm": "git_sha1", "digest": "485e84b714e42ca6a62d0c00b643a42fd045b1af", "size_bytes": 16669},
+    "sample_finetune_vision.py": {"algorithm": "git_sha1", "digest": "0b669758018d8c780058cfaa8fb40a6518bbcd91", "size_bytes": 19617},
+    "sample_inference_phi4mm.py": {"algorithm": "git_sha1", "digest": "9e425b0d04dbc3c6fc616f4acdabe610ab6b893b", "size_bytes": 10498},
+    "special_tokens_map.json": {"algorithm": "git_sha1", "digest": "330140f0678dc92ae683e1c1cccffc6a001251ae", "size_bytes": 473},
+    "speech_conformer_encoder.py": {"algorithm": "git_sha1", "digest": "d1b0dd2aa513530fa927b5409b69f15364b243b9", "size_bytes": 110521},
+    "tokenizer.json": {"algorithm": "sha256", "digest": "4c1b9f641d4f8b7247b8d5007dd3b6a9f6a87cb5123134fe0d326f14d10c0585", "size_bytes": 15524479},
+    "tokenizer_config.json": {"algorithm": "git_sha1", "digest": "eb04aec9ccf2d3bc9f8d28bc8d4e2d4c3a144460", "size_bytes": 3248},
+    "vision_siglip_navit.py": {"algorithm": "git_sha1", "digest": "e3da680471f4432a9828b42c7ad8de0e72e08e66", "size_bytes": 78218},
+    "vocab.json": {"algorithm": "git_sha1", "digest": "ea953a43348cdb3776cb7fd9ea02e3784febde34", "size_bytes": 3910310}
+  }
+}
